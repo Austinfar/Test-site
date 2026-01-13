@@ -20,6 +20,7 @@ const Footer: React.FC = () => {
 
           <div className="flex flex-wrap gap-8 md:justify-end">
             <a href="/blog" className="text-gray-400 hover:text-white transition-colors">Blog</a>
+            <a href="/booking" className="text-gray-400 hover:text-white transition-colors">Book a Call</a>
             <a href="#" className="text-gray-400 hover:text-white transition-colors">Case Studies</a>
             <a href="#" className="text-gray-400 hover:text-white transition-colors">Methodology</a>
             <a href="#" className="text-gray-400 hover:text-white transition-colors">Pricing</a>

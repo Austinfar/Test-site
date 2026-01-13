@@ -10,6 +10,7 @@ import BookingCalendar from './components/BookingCalendar';
 import Footer from './components/Footer';
 import BlogPage from './components/BlogPage';
 import ArticlePage from './components/ArticlePage';
+import BookingPage from './components/BookingPage';
 import HomePageSEO from './components/HomePageSEO';
 
 const HomePage: React.FC = () => {
@@ -33,6 +34,7 @@ const App: React.FC = () => {
         <Route path="/" element={<HomePage />} />
         <Route path="/blog" element={<BlogPage />} />
         <Route path="/blog/:slug" element={<ArticlePage />} />
+        <Route path="/booking" element={<BookingPage />} />
       </Routes>
       <Footer />
     </div>
